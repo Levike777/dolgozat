@@ -1,0 +1,12 @@
+.kiemelt {
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+#hazkartya {
+  border: 2px solid #ccc;
+  padding: 18px;
+  box-shadow: 2px 2px 8px #ddd;
+  margin-bottom: 16px;
+  border-radius: 8px;
+}
